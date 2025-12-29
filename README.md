@@ -1,0 +1,1 @@
+# openshift-disconnected-pre-install
