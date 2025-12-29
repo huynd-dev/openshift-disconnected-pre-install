@@ -1,0 +1,12 @@
+kind: ImageSetConfiguration
+apiVersion: mirror.openshift.io/v2alpha1
+archiveSize: 15
+mirror:
+  platform:
+    channels:
+    - name: stable-4.20
+      type: ocp
+      minVersion: 4.20.2
+      maxVersion: 4.20.8
+    graph: true
+  operators: []
